@@ -1,4 +1,3 @@
-## Available Modifiers
 * Left Shift: `LEFT_SHIFT`, `LS`, `L_SHIFT`
 * Right Shift: `RIGHT_SHIFT`, `RS`, `R_SHIFT`
 * Left Alt: `LEFT_ALT`, `LA`, `L_ALT`
